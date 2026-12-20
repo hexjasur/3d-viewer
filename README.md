@@ -2,6 +2,12 @@
 
 A fast, dependency-light viewer for glTF 2.0 3D models (`.glb` and `.gltf`), running entirely in the browser.
 
+**Live demo:** https://hexjasur.github.io/3d-viewer/
+
+![glb-viewer showing the Avocado sample model with its stats panel](docs/screenshot-avocado.png)
+
+Try the **Avocado** sample from the *Samples* tab. It shows the stats panel, PBR materials and orbit controls.
+
 - Drop a file, paste a URL, or pick a sample model
 - Inspect stats: meshes, triangles, vertices, materials, textures, nodes, bounding box
 - Orbit, zoom and pan with damping; fit-to-view; optional auto-rotate

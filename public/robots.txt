@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hexjasur.github.io/3d-viewer/sitemap.xml
